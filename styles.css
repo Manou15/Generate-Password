@@ -1,0 +1,59 @@
+body {
+    font-family: sans-serif;
+    text-align: center;
+    background-color: hsl(120, 55%, 49%);
+}
+
+h1{
+    color: #fff;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 2em;
+}
+
+ input[type = "checkbox"] {
+    width: 100px;
+    height: 3em;
+    color: red;
+} 
+
+label{
+      font-family: 'Courier New', Courier, monospace;
+      font-weight: bold;
+    font-size: 1.25em;
+    margin: 10px 0;
+    display: flex;
+    align-items: center;
+
+}
+
+label input {
+    margin: 10px;
+    text-align: center;
+}
+
+input[type = "number"]{
+    padding: 10px 12px;
+    text-align: center;
+    font-size: 1.23em;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+}
+
+button{
+    padding: 10px 12px;
+    font-size: 1.3em;
+    border: 2px solid black;
+    border-radius: 10px;
+    background-color: #000;
+    color: #fff;
+    transition: 0.2s;
+}
+
+button:hover{
+    background-color: hsl(120, 55%, 59%);
+}
+
+#password{
+    font-size: 1.2em;
+}
